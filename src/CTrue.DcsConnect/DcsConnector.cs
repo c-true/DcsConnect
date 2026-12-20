@@ -24,7 +24,7 @@ using RurouniJones.Dcs.Grpc.V0.World;
 namespace CTrue.DcsConnect
 {
     /// <summary>
-    /// Communicates with DCS using the gRPC interface provided by the Rust-DCS project...
+    /// Communicates with DCS using the gRPC interface provided by the Rust-DCS project..
     /// </summary>
     public interface IDcsConnector : IDisposable
     {
