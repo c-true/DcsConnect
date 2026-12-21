@@ -4,7 +4,7 @@
         <MajorVersion>1</MajorVersion>
         <MinorVersion>0</MinorVersion>
 	    <PatchLevel>0</PatchLevel>
-        <BuildCounter>25</BuildCounter>
+        <BuildCounter>26</BuildCounter>
         <Tag>-alpha</Tag>
         <GitCommitId></GitCommitId>
         <RootFolder>$([System.IO.Path]::GetDirectoryName($([MSBuild]::GetPathOfFileAbove('.gitignore', '$(MSBuildThisFileDirectory)'))))</RootFolder>
