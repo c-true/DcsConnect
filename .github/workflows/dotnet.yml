@@ -21,7 +21,7 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Build and pack
-        run: dotnet pack src\CTrue.DcsConnect\CTrue.DcsConnect.csproj --configuration Release
+        run: dotnet build src\CTrue.DcsConnect\CTrue.DcsConnect.csproj --configuration Release
 
       - name: NuGet login
         if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
